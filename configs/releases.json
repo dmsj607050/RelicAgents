@@ -1,0 +1,22 @@
+{
+  "geometry": {
+    "name": "RelicGeometry",
+    "legacy": "V5 Stage 1",
+    "role": "baseline"
+  },
+  "v1.0": {
+    "name": "RelicAgents v1.0",
+    "legacy": "V5 Stage 2",
+    "role": "static reranking"
+  },
+  "v2.0": {
+    "name": "RelicAgents v2.0",
+    "legacy": "BronzeWorld V3 Dual-LoRA",
+    "role": "stable"
+  },
+  "v3.0-dev": {
+    "name": "RelicAgents v3.0-dev",
+    "legacy": "RelicWorld V4",
+    "role": "experimental"
+  }
+}
